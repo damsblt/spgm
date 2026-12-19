@@ -135,6 +135,11 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+        <p style={{ marginTop: "1.25rem" }}>
+          <Link href="/parcours" className="btn btn--solid">
+            Parcours syndical
+          </Link>
+        </p>
       </section>
 
       <section className="section">

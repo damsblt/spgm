@@ -899,6 +899,271 @@ img {
   word-break: break-word;
 }
 
+/* Parcours / timeline */
+.parcours-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.parcours-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.parcours-filters button,
+.parcours-years button {
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.4rem 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.parcours-filters button.is-active,
+.parcours-filters button:hover,
+.parcours-years button:hover {
+  border-color: var(--navy);
+  color: var(--navy);
+}
+
+.parcours-filters__legislatif.is-active {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--white);
+}
+
+.parcours-filters__audition.is-active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--white);
+}
+
+.parcours-filters__administratif.is-active {
+  border-color: #3d5a40;
+  background: #3d5a40;
+  color: var(--white);
+}
+
+.parcours-filters__syndical.is-active {
+  border-color: #8a5a12;
+  background: #8a5a12;
+  color: var(--white);
+}
+
+.parcours-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.parcours-nav .btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.parcours-nav__status {
+  margin: 0;
+  min-width: 4.5rem;
+  text-align: center;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.parcours-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.parcours-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.parcours-legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.parcours-swatch {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.parcours-swatch--legislatif { background: var(--navy); }
+.parcours-swatch--audition { background: var(--accent); }
+.parcours-swatch--administratif { background: #3d5a40; }
+.parcours-swatch--syndical { background: #8a5a12; }
+
+.parcours-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.parcours-track {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.15rem;
+  border-left: 3px solid var(--line);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.parcours-item {
+  position: relative;
+  scroll-margin-top: 5.75rem;
+}
+
+.parcours-item__btn {
+  width: 100%;
+  text-align: left;
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem 0.95rem 1.15rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--navy);
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+.parcours-item--audition .parcours-item__btn { border-left-color: var(--accent); }
+.parcours-item--administratif .parcours-item__btn { border-left-color: #3d5a40; }
+.parcours-item--syndical .parcours-item__btn { border-left-color: #8a5a12; }
+
+.parcours-item.is-hovered .parcours-item__btn,
+.parcours-item.is-selected .parcours-item__btn {
+  border-color: var(--navy);
+  box-shadow: 0 8px 24px rgba(11, 28, 45, 0.08);
+}
+
+.parcours-item__marker {
+  position: absolute;
+  left: -1.52rem;
+  top: 1.15rem;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  background: var(--navy);
+  border: 2px solid var(--paper);
+}
+
+.parcours-item--audition .parcours-item__marker { background: var(--accent); }
+.parcours-item--administratif .parcours-item__marker { background: #3d5a40; }
+.parcours-item--syndical .parcours-item__marker { background: #8a5a12; }
+
+.parcours-item__date {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.parcours-item__kind {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.parcours-item__kind--legislatif { color: var(--navy); }
+.parcours-item__kind--audition { color: var(--accent); }
+.parcours-item__kind--administratif { color: #3d5a40; }
+.parcours-item__kind--syndical { color: #8a5a12; }
+
+.parcours-item__detail {
+  display: none;
+}
+
+.parcours-item__title {
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.parcours-item__summary {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.parcours-detail {
+  position: sticky;
+  top: 5.5rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--navy);
+  padding: 1.2rem 1.15rem 1.3rem;
+}
+
+.parcours-detail--audition { border-top-color: var(--accent); }
+.parcours-detail--administratif { border-top-color: #3d5a40; }
+.parcours-detail--syndical { border-top-color: #8a5a12; }
+
+.parcours-detail__kicker {
+  margin: 0 0 0.35rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.parcours-detail h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display);
+  color: var(--navy);
+  font-size: 1.45rem;
+  line-height: 1.2;
+}
+
+.parcours-detail p {
+  margin: 0 0 0.75rem;
+}
+
+.parcours-detail__sources {
+  margin: 0.5rem 0 0.85rem;
+  padding-left: 1.15rem;
+}
+
+.parcours-detail__sources a,
+.parcours-item__detail a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.parcours-detail__hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.parcours-note {
+  margin-top: 1.75rem;
+}
+
 /* Footer */
 .site-footer {
   margin-top: 2rem;
@@ -1008,6 +1273,47 @@ img {
   .timeline__item {
     grid-template-columns: 1fr;
     gap: 0.25rem;
+  }
+
+  .parcours-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .parcours-detail {
+    display: none;
+  }
+
+  .parcours-item.is-selected .parcours-item__detail {
+    display: block;
+    margin-top: 0.55rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--navy);
+    padding: 1rem 1rem 1.1rem;
+  }
+
+  .parcours-item--audition.is-selected .parcours-item__detail {
+    border-top-color: var(--accent);
+  }
+
+  .parcours-item--administratif.is-selected .parcours-item__detail {
+    border-top-color: #3d5a40;
+  }
+
+  .parcours-item--syndical.is-selected .parcours-item__detail {
+    border-top-color: #8a5a12;
+  }
+
+  .parcours-item__detail h2 {
+    margin: 0 0 0.75rem;
+    font-family: var(--font-display);
+    color: var(--navy);
+    font-size: 1.3rem;
+    line-height: 1.2;
+  }
+
+  .parcours-toolbar {
+    flex-direction: column;
   }
 
   .committee__row {

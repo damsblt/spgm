@@ -23,6 +23,7 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 | Route | Contenu |
 | --- | --- |
 | `/` | Accueil — présentation & historique |
+| `/parcours` | Timeline interactive du parcours syndical |
 | `/communications` | Liste des articles |
 | `/communications/[slug]` | Article |
 | `/comite` | Comité |
