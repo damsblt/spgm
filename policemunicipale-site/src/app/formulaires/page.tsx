@@ -45,7 +45,9 @@ export default function FormulairesPage() {
           </p>
           <p>Case postale — 1211 Genève 2</p>
           <p>
-            <a href="mailto:info@policemunicipale.ch">info@policemunicipale.ch</a>
+            <a className="btn btn--solid" href="mailto:info@policemunicipale.ch">
+              info@policemunicipale.ch
+            </a>
           </p>
         </div>
       </section>

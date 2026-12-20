@@ -25,7 +25,9 @@ export default function ContactPage() {
           <p>1211 Genève 2</p>
           <h2 style={{ marginTop: "1.25rem" }}>Courriel</h2>
           <p>
-            <a href="mailto:info@policemunicipale.ch">info@policemunicipale.ch</a>
+            <a className="btn btn--solid" href="mailto:info@policemunicipale.ch">
+              info@policemunicipale.ch
+            </a>
           </p>
         </div>
       </section>

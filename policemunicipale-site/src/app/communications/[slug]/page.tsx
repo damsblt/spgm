@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ExternalLink } from "@/components/ExternalLink";
 import { MarkdownBody } from "@/components/MarkdownBody";
 import {
   formatDateFr,
@@ -43,16 +44,18 @@ export default async function ArticlePage({ params }: Props) {
             {article.date ? (
               <time dateTime={article.date}>{formatDateFr(article.date)}</time>
             ) : null}
-            {article.source ? (
-              <a href={article.source} rel="noreferrer" target="_blank">
-                Source originale
-              </a>
-            ) : null}
           </div>
         </section>
       </div>
       <section className="section section--narrow">
         <MarkdownBody html={html} />
+        {article.articleUrl ? (
+          <p className="article-external">
+            <ExternalLink href={article.articleUrl}>
+              Lire l’article externe
+            </ExternalLink>
+          </p>
+        ) : null}
       </section>
     </>
   );

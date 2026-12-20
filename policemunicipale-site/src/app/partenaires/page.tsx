@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { ExternalLink } from "@/components/ExternalLink";
 import { MarkdownBody } from "@/components/MarkdownBody";
 import { getPage } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
@@ -27,12 +28,12 @@ export default async function PartenairesPage() {
           Partenaires
         </h2>
         <div className="partner-logos">
-          <a href="http://www.vspb.org/fr/" rel="noreferrer" target="_blank">
+          <ExternalLink href="http://www.vspb.org/fr/" className="btn--ghost-ink">
             <Image src="/images/fsfp.jpg" alt="FSFP" width={120} height={56} />
-          </a>
-          <a href="http://www.uspro.ch/" rel="noreferrer" target="_blank">
+          </ExternalLink>
+          <ExternalLink href="http://www.uspro.ch/" className="btn--ghost-ink">
             <Image src="/images/uspro.jpg" alt="USPRO" width={120} height={56} />
-          </a>
+          </ExternalLink>
         </div>
 
         <h2 className="page-title" style={{ fontSize: "1.5rem" }}>
@@ -43,14 +44,9 @@ export default async function PartenairesPage() {
           Fonctionnaires de Police.
         </p>
         <p style={{ margin: "1rem 0 2rem" }}>
-          <a
-            className="btn btn--solid"
-            href="https://www.vspb.org/fr/pour_les_membres/offres_pour_les_membres"
-            rel="noreferrer"
-            target="_blank"
-          >
+          <ExternalLink href="https://www.vspb.org/fr/pour_les_membres/offres_pour_les_membres">
             Voir l’offre FSPF
-          </a>
+          </ExternalLink>
         </p>
 
         {html ? (

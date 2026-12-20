@@ -4,6 +4,7 @@ import matter from "gray-matter";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const COMMUNICATIONS_DIR = path.join(CONTENT_DIR, "communications");
+export const FALLBACK_FEATURED_IMAGE = "/og-image.jpg";
 
 export type PageMeta = {
   slug: string;
@@ -17,14 +18,17 @@ export type ArticleMeta = {
   title: string;
   date?: string;
   source?: string;
+  articleUrl?: string;
   excerpt: string;
   body: string;
-  featuredImage?: string;
+  featuredImage: string;
+  featuredImageFallback: boolean;
 };
 
 function stripMetaLines(raw: string): {
   title: string;
   source?: string;
+  articleUrl?: string;
   date?: string;
   body: string;
 } {
@@ -32,6 +36,7 @@ function stripMetaLines(raw: string): {
   const lines = content.split("\n");
   let title = "";
   let source: string | undefined;
+  let articleUrl: string | undefined;
   let date: string | undefined;
   let i = 0;
 
@@ -52,6 +57,12 @@ function stripMetaLines(raw: string): {
       i++;
       continue;
     }
+    const articleMatch = line.match(/^\*\*Article:\*\*\s*(.+)$/i);
+    if (articleMatch) {
+      articleUrl = articleMatch[1].trim();
+      i++;
+      continue;
+    }
     const dateMatch = line.match(/^\*\*Date:\*\*\s*(.+)$/i);
     if (dateMatch) {
       date = dateMatch[1].trim();
@@ -66,7 +77,7 @@ function stripMetaLines(raw: string): {
   }
 
   const body = lines.slice(i).join("\n").trim();
-  return { title: title || "Sans titre", source, date, body };
+  return { title: title || "Sans titre", source, articleUrl, date, body };
 }
 
 function rewriteImagePaths(markdown: string): string {
@@ -78,6 +89,37 @@ function rewriteImagePaths(markdown: string): string {
 function firstImage(markdown: string): string | undefined {
   const match = markdown.match(/!\[[^\]]*\]\((\/images\/[^)]+)\)/);
   return match?.[1];
+}
+
+function hostOf(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+}
+
+function urlsInBody(markdown: string): string[] {
+  const withoutImages = markdown.replace(/!\[[^\]]*\]\([^)]+\)/g, "");
+  const matches = withoutImages.match(/https?:\/\/[^\s)>\]]+/g) ?? [];
+  return matches.map((url) => url.replace(/[.,;]+$/, ""));
+}
+
+export function resolveExternalArticleUrl(article: {
+  source?: string;
+  articleUrl?: string;
+  body: string;
+}): string | undefined {
+  if (article.articleUrl) return article.articleUrl;
+
+  const urls = urlsInBody(article.body);
+  const press = urls.find((url) => {
+    const host = hostOf(url);
+    return Boolean(host) && host !== "policemunicipale.ch";
+  });
+  if (press) return press;
+  if (article.source) return article.source;
+  return urls[0];
 }
 
 function excerptFrom(markdown: string, max = 180): string {
@@ -116,14 +158,21 @@ export function getAllArticles(): ArticleMeta[] {
     const raw = fs.readFileSync(path.join(COMMUNICATIONS_DIR, file), "utf8");
     const parsed = stripMetaLines(raw);
     const body = rewriteImagePaths(parsed.body);
+    const ownImage = firstImage(body);
     return {
       slug,
       title: parsed.title,
       date: parsed.date,
       source: parsed.source,
+      articleUrl: resolveExternalArticleUrl({
+        source: parsed.source,
+        articleUrl: parsed.articleUrl,
+        body,
+      }),
       body,
       excerpt: excerptFrom(body),
-      featuredImage: firstImage(body),
+      featuredImage: ownImage ?? FALLBACK_FEATURED_IMAGE,
+      featuredImageFallback: !ownImage,
     } satisfies ArticleMeta;
   });
 

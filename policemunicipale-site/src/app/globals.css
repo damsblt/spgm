@@ -423,14 +423,16 @@ img {
 /* Communications */
 .article-list {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.15rem;
 }
 
 .article-card {
   display: grid;
-  grid-template-columns: 140px 1fr;
-  gap: 1.1rem;
-  padding: 1rem;
+  grid-template-rows: auto 1fr;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
   background: var(--white);
   border: 1px solid var(--line);
   text-decoration: none;
@@ -446,22 +448,34 @@ img {
 
 .article-card__media {
   background: var(--paper-2);
-  min-height: 100px;
+  min-height: 168px;
   overflow: hidden;
 }
 
 .article-card__media img {
   width: 100%;
-  height: 100%;
+  height: 168px;
   object-fit: cover;
+  object-position: center 35%;
   display: block;
-  min-height: 100px;
+}
+
+.article-card__media--fallback {
+  background: var(--navy-deep);
+}
+
+.article-card__media--fallback img {
+  object-position: center;
+}
+
+.article-card__body {
+  padding: 0.95rem 1rem 1.1rem;
 }
 
 .article-card__placeholder {
   width: 100%;
   height: 100%;
-  min-height: 100px;
+  min-height: 168px;
   background:
     linear-gradient(135deg, var(--navy) 0%, #1c3d66 100%);
   opacity: 0.85;
@@ -486,6 +500,10 @@ img {
   margin: 0;
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+.article-external {
+  margin: 1.75rem 0 0;
 }
 
 .meta-row {
@@ -554,6 +572,23 @@ img {
   font-weight: 600;
 }
 
+.prose a.btn,
+.members-content a.btn,
+.parcours-detail__sources a.btn,
+.parcours-item__detail a.btn {
+  margin: 0.25rem 0.35rem 0.25rem 0;
+  text-decoration: none;
+  font-weight: 700;
+  white-space: normal;
+  text-align: left;
+}
+
+.prose a.btn img,
+.partner-logos a.btn img {
+  margin: 0;
+  display: block;
+}
+
 /* Comité */
 .committee {
   display: grid;
@@ -591,7 +626,7 @@ img {
 }
 
 .partner-logos a {
-  display: block;
+  display: inline-flex;
   background: var(--white);
   border: 1px solid var(--line);
   padding: 0.75rem 1rem;
@@ -1145,13 +1180,13 @@ img {
 
 .parcours-detail__sources {
   margin: 0.5rem 0 0.85rem;
-  padding-left: 1.15rem;
+  padding-left: 0;
+  list-style: none;
 }
 
 .parcours-detail__sources a,
 .parcours-item__detail a {
   font-weight: 700;
-  text-decoration: underline;
 }
 
 .parcours-detail__hint {
@@ -1261,13 +1296,15 @@ img {
     display: flex;
   }
 
-  .article-card {
+  .article-list {
     grid-template-columns: 1fr;
   }
 
   .article-card__media,
-  .article-card__placeholder {
-    min-height: 160px;
+  .article-card__placeholder,
+  .article-card__media img {
+    min-height: 180px;
+    height: 180px;
   }
 
   .timeline__item {

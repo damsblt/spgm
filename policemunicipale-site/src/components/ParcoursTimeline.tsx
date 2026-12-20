@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { ExternalLink } from "@/components/ExternalLink";
 import {
   PARCOURS_EVENTS,
   PARCOURS_KINDS,
@@ -31,9 +32,7 @@ function EventDetail({
         <ul className="parcours-detail__sources">
           {event.sources.map((source) => (
             <li key={source.href}>
-              <a href={source.href} rel="noreferrer" target="_blank">
-                {source.label}
-              </a>
+              <ExternalLink href={source.href}>{source.label}</ExternalLink>
             </li>
           ))}
         </ul>
