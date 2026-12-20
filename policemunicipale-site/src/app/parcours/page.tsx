@@ -4,7 +4,7 @@ import { ParcoursTimeline } from "@/components/ParcoursTimeline";
 export const metadata: Metadata = {
   title: "Parcours",
   description:
-    "Chronologie du statut de la police municipale genevoise, du brevet fédéral et des démarches du SPMG, au 19 décembre 2026.",
+    "Chronologie du statut de la police municipale genevoise, du brevet fédéral et des démarches du SPMG, au 20 décembre 2026.",
 };
 
 export default function ParcoursPage() {
@@ -16,7 +16,7 @@ export default function ParcoursPage() {
           <p className="lede">
             Chronologie du statut de la police municipale genevoise, du brevet
             fédéral de policier et des démarches du syndicat. État des lieux au
-            19 décembre 2026. Seuls des faits établis y figurent.
+            20 décembre 2026. Seuls des faits établis y figurent.
           </p>
         </section>
       </div>
