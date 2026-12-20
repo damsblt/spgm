@@ -17,7 +17,9 @@ export function Footer() {
           <Link href="/formulaires">Adhésion</Link>
           <Link href="/espace-membres">Espace membres</Link>
           <Link href="/mentions">Mentions légales</Link>
-          <a href="mailto:info@policemunicipale.ch">info@policemunicipale.ch</a>
+          <a className="btn btn--ghost" href="mailto:info@policemunicipale.ch">
+            info@policemunicipale.ch
+          </a>
         </div>
         <p className="site-footer__note">
           Brouillon local — contenu exporté de policemunicipale.ch. Hors
