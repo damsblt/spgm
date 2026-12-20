@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { isExternalHref } from "@/lib/links";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const COMMUNICATIONS_DIR = path.join(CONTENT_DIR, "communications");
@@ -120,6 +121,116 @@ export function resolveExternalArticleUrl(article: {
   if (press) return press;
   if (article.source) return article.source;
   return urls[0];
+}
+
+function plainPublishedText(markdown: string): string {
+  return markdown
+    .replace(/<iframe[\s\S]*?<\/iframe>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/!\[[^\]]*\]\([^)]+\)/g, " ")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\[\]\([^)]+\)/g, " ");
+}
+
+function isSkippableParagraph(text: string): boolean {
+  const value = text.trim();
+  if (!value) return true;
+  if (/^[-_*]{3,}$/.test(value.replace(/\s/g, ""))) return true;
+  if (/^_+$/.test(value.replace(/[\s_]/g, ""))) return true;
+  if (/^_{3,}$/.test(value.replace(/\s/g, ""))) return true;
+  if (/^\d{1,2}[./]\d{1,2}[./]\d{2,4}$/.test(value)) return true;
+  if (/^https?:\/\/\S+$/i.test(value)) return true;
+  if (/^sources?\s*:/i.test(value)) return true;
+  if (/^chers collègues( et amis)?,?$/i.test(value)) return true;
+  if (/^[-–—]*\s*ci-dessous,/i.test(value)) return true;
+  return false;
+}
+
+function cleanPublishedParagraph(text: string): string {
+  return text
+    .replace(/^#{1,6}\s*/, "")
+    .replace(/^-->/, "")
+    .replace(/\*\*/g, "")
+    .replace(/__/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function firstPublishedSentence(text: string): string {
+  let quoteDepth = 0;
+  let inStraightQuote = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (ch === "«") quoteDepth++;
+    else if (ch === "»") quoteDepth = Math.max(0, quoteDepth - 1);
+    else if (ch === '"') inStraightQuote = !inStraightQuote;
+    else if (
+      (ch === "." || ch === "!" || ch === "?") &&
+      quoteDepth === 0 &&
+      !inStraightQuote
+    ) {
+      const next = text[i + 1];
+      if (!next || /\s/.test(next)) {
+        return text.slice(0, i + 1).trim();
+      }
+    }
+  }
+  return text.trim();
+}
+
+/** Chapô, or the first sentence already published in the article body. */
+export function publishedSubtitle(markdown: string): string {
+  const paragraphs = plainPublishedText(markdown)
+    .split(/\n\s*\n/)
+    .map((part) => ({
+      heading: /^#{1,6}\s+/.test(part.trim()),
+      text: cleanPublishedParagraph(part),
+    }))
+    .filter((part) => !isSkippableParagraph(part.text));
+
+  if (paragraphs.length === 0) return "";
+
+  const first = paragraphs[0];
+  const prose = paragraphs.find((part) => !part.heading);
+  const headingIsChapô =
+    first.heading && (first.text.length > 140 || /[.!?]/.test(first.text));
+  const chosen =
+    first.heading && !headingIsChapô && prose ? prose.text : first.text;
+  return firstPublishedSentence(chosen);
+}
+
+function stripTrailingQuotes(url: string): string {
+  return url.replace(/["'\u201C\u201D\u2018\u2019]+$/g, "").trim();
+}
+
+function unwrapFacebookEmbed(url: string): string {
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.replace(/^www\./, "");
+    if (host !== "facebook.com" || !parsed.pathname.includes("/plugins/video.php")) {
+      return url;
+    }
+    const embedded = parsed.searchParams.get("href");
+    return embedded ? stripTrailingQuotes(embedded) : url;
+  } catch {
+    return url;
+  }
+}
+
+/**
+ * External destination for the preview list.
+ * Never falls back to an internal /communications/[slug] route.
+ */
+export function externalCommunicationHref(article: {
+  articleUrl?: string;
+  source?: string;
+}): string | undefined {
+  for (const candidate of [article.articleUrl, article.source]) {
+    if (!candidate) continue;
+    const href = unwrapFacebookEmbed(stripTrailingQuotes(candidate));
+    if (isExternalHref(href)) return href;
+  }
+  return undefined;
 }
 
 function excerptFrom(markdown: string, max = 180): string {
