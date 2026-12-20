@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ParcoursBrevetChronologie } from "@/components/ParcoursBrevetChronologie";
 import { ParcoursTimeline } from "@/components/ParcoursTimeline";
 
 export const metadata: Metadata = {
@@ -31,6 +32,20 @@ export default function ParcoursPage() {
             de cette chronologie.
           </p>
         </aside>
+      </section>
+      <section className="section parcours-chain-section">
+        <div className="section__head">
+          <h2>Demande de brevet fédéral</h2>
+          <p>
+            Chronologie de la demande tendant à ce que les agents des polices
+            municipales genevoises puissent obtenir le brevet fédéral de
+            policier. Les dates, les organes et les motifs suivent l’arrêt{" "}
+            <span className="parcours-ref">B-2051/2022</span>, sauf pour
+            l’attribution faite par la presse. Ce qui n’a pas été trouvé est dit
+            comme non trouvé.
+          </p>
+        </div>
+        <ParcoursBrevetChronologie />
       </section>
     </>
   );
