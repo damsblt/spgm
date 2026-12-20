@@ -36,11 +36,11 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
     kind: "syndical",
     title: "Le site du syndicat date de 1922 l’Union des agents municipaux",
     summary:
-      "Le site du SPMG place de 1922 à 2000 l’Union des agents municipaux de la Ville de Genève. Aucune source parlementaire lue ne date une création en 1921.",
+      "Le site du SPMG place de 1922 à 2000 l’Union des agents municipaux de la Ville de Genève. Le site ne donne pas de jour.",
     detail: [
-      "Le site du Syndicat des polices municipales genevoises écrit : « 1922 à 2000 : Union des Agents Municipaux de la Ville de Genève (UDAM) ». Il ne donne pas de jour. Aucun rapport du Grand Conseil, aucun Mémorial et aucun registre consulté ne confirme une création en 1921.",
-      "Le même site date ensuite le Syndicat des agents de sécurité municipale de 2000 à 2007, le Syndicat de la police municipale de la Ville de Genève de 2007 à 2013, et le Syndicat des polices municipales genevoises depuis 2013. Il date de 1964 l’adhésion à la Fédération suisse des fonctionnaires de police. Il ne décrit pas une séparation des communes d’avec la Ville dans les années 1960.",
-      "En 1998, un rapport du Conseil municipal de la Ville de Genève nomme encore l’UDAM et la présente comme la section genevoise de cette fédération. Ce rapport ne date pas la fondation.",
+      "Le site du Syndicat des polices municipales genevoises écrit : « 1922 à 2000 : Union des Agents Municipaux de la Ville de Genève (UDAM) ». Il ne donne pas de jour.",
+      "Le même site date ensuite le Syndicat des agents de sécurité municipale de 2000 à 2007, le Syndicat de la police municipale de la Ville de Genève de 2007 à 2013, et le Syndicat des polices municipales genevoises depuis 2013. Il date de 1964 l’adhésion à la Fédération suisse des fonctionnaires de police.",
+      "En 1998, un rapport du Conseil municipal de la Ville de Genève nomme encore l’UDAM et la présente comme la section genevoise de cette fédération.",
     ],
     sources: [
       {
@@ -63,7 +63,7 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
     summary:
       "Le PL 7661 retire le titre « Police municipale » et la notion de « policier », au profit de l’appellation d’agents de sécurité municipaux.",
     detail: [
-      "Le 19 juin 1997, le Conseil d’État a déposé le projet de loi 7661. Ce projet modifie la loi sur la police pour définir la fonction des agents communaux par rapport au corps de police. L’exposé des motifs, lu dans le Mémorial, indique qu’il convenait d’ancrer dans la loi une définition précise de cette fonction, moyennant l’abandon du titre « Police municipale » ou de toute autre référence à la notion de « policier », au profit de l’appellation d’agents de sécurité municipaux.",
+      "Le 19 juin 1997, le Conseil d’État a déposé le projet de loi 7661. Ce projet modifie la loi sur la police pour définir la fonction des agents communaux par rapport au corps de police. L’exposé des motifs indique qu’il convenait d’ancrer dans la loi une définition précise de cette fonction, moyennant l’abandon du titre « Police municipale » ou de toute autre référence à la notion de « policier », au profit de l’appellation d’agents de sécurité municipaux.",
       "Le même exposé écrit que l’action sur le terrain ne justifiait toutefois pas le statut de policier. Ces textes de 1997 portent sur le statut et l’appellation. Ils ne parlent pas du brevet fédéral, qui n’existait pas encore.",
     ],
     sources: [
@@ -251,7 +251,7 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
       "Sur le PL 10178, la commission judiciaire et de la police auditionne le syndicat des agents de la Ville et l’association des agents des communes.",
     detail: [
       "Le 6 mars 2008, la commission judiciaire et de la police a auditionné Alain Nicolet, président de l’Association des agents de sécurité municipaux des communes genevoises, et Emmanuel Droz, secrétaire du syndicat des agents de sécurité municipaux de la Ville. Le compte rendu figure dans le rapport PL 10178-A.",
-      "Le PL 10178 portait sur le statut et les missions des agents de sécurité municipaux. Cette audition précède le nom SPMG. Le rapport présente l’association des communes comme membre de la Fédération suisse des fonctionnaires de police, et le secrétaire du syndicat de la Ville comme affilié à la même fédération. Il ne date pas la création de ces organisations.",
+      "Le PL 10178 portait sur le statut et les missions des agents de sécurité municipaux. Cette audition précède le nom SPMG. Le rapport présente l’association des communes comme membre de la Fédération suisse des fonctionnaires de police, et le secrétaire du syndicat de la Ville comme affilié à la même fédération.",
     ],
     sources: [
       {
@@ -351,7 +351,7 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
       "Selon le site du syndicat, le Syndicat de la police municipale de la Ville modifie ses statuts et devient le Syndicat des polices municipales genevoises.",
     detail: [
       "Le site du SPMG écrit que, le 1er octobre 2013, le syndicat de la Police municipale de la Ville de Genève a modifié son statut et est devenu le Syndicat des polices municipales genevoises, afin de répondre aux attentes des agents des communes du canton.",
-      "Le rapport PL 11333-A, pour l’audition du 20 novembre 2014, nomme déjà le Syndicat des polices municipales genevoises et l’Union des polices municipales genevoises comme deux organisations distinctes. Ce rapport ne date pas la création de l’Union.",
+      "Le rapport PL 11333-A, pour l’audition du 20 novembre 2014, nomme déjà le Syndicat des polices municipales genevoises et l’Union des polices municipales genevoises comme deux organisations distinctes.",
     ],
     sources: [
       {
@@ -502,7 +502,7 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
     detail: [
       "Les rapports M-1406 A et M-1407 A placent l’audition de Damien Menétrey, président du SPMG, et d’Hector Salvador, secrétaire, dans la séance du 9 mai 2019 de la commission de la sécurité, du domaine public, de l’information et de la communication. Les deux motions avaient été renvoyées à cette commission le 27 février 2019.",
       "La motion M-1406, « Sécurisons le métier d’agent de la police municipale », demandait notamment de débloquer une classe salariale et d’étudier les conséquences de faire passer le brevet fédéral aux agents. La motion M-1407, « Pour une adéquation des moyens des agent-e-s de la police municipale », portait sur les effectifs, le matériel, le mandat et la formation, et demandait un statut spécial pour l’accès au brevet sans port d’arme.",
-      "Le Mémorial du Conseil municipal du 7 octobre 2024, en présentant le rapport M-1407 A, dit que le président du SPMG est venu le 12 septembre 2019. Les deux rapports de commission placent cette audition à la séance du 9 mai 2019, et relatent le 12 septembre 2019 l’audition de Guillaume Barazzone. Les deux indications sont rapportées. Elles ne sont pas conciliées ici.",
+      "Le Mémorial du Conseil municipal du 7 octobre 2024, en présentant le rapport M-1407 A, dit que le président du SPMG est venu le 12 septembre 2019. Les deux rapports de commission placent cette audition à la séance du 9 mai 2019, et relatent le 12 septembre 2019 l’audition de Guillaume Barazzone. Les deux dates diffèrent.",
     ],
     sources: [
       {
@@ -529,7 +529,7 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
     summary:
       "Le plan de formation de l’Institut suisse de police cite un règlement d’examen du 1er novembre 2019. Ce plan ne prévoit pas de passerelle pour atteindre le brevet.",
     detail: [
-      "Le plan de formation policière, document de l’organe responsable, porte la mention « Neuchâtel, le 14.06.2019 » et cite, parmi ses bases, le « Règlement concernant l’Examen professionnel de Policier / Policière du 1er novembre 2019 ». Le texte intégral de ce règlement daté du 1er novembre 2019 n’a pas été retrouvé sur les pages officielles consultées.",
+      "Le plan de formation policière, document de l’organe responsable, porte la mention « Neuchâtel, le 14.06.2019 » et cite, parmi ses bases, le « Règlement concernant l’Examen professionnel de Policier / Policière du 1er novembre 2019 ».",
       "Dans ce plan, le mot « passerelles » désigne les voies ouvertes aux titulaires du brevet vers des carrières de spécialistes ou de cadres, notamment l’examen professionnel supérieur. Il ne désigne pas une voie permettant d’atteindre le brevet. Le plan ne nomme ni Genève ni les agents de la police municipale genevoise. La seule mention de Genève est le nom de Monica Bonfanti, police cantonale, parmi les auteurs.",
       "Le 24 mars 2020, l’Institut suisse de police a écrit que l’entrée en vigueur du nouveau règlement était reportée au 1er janvier 2021, et que le règlement du 18 juin 2012 restait valable jusqu’au 31 décembre 2020. Le règlement ensuite publié porte la date du 26 novembre 2020. Le SEFRI l’a approuvé le même jour. Il entre en vigueur le 1er janvier 2021, abroge le règlement du 18 juin 2012, prévoit le premier examen préliminaire en 2021 et le premier examen principal en 2022. Il admet à l’examen préliminaire les candidats qui ont notamment suivi une école de police reconnue et qui sont employés par la Confédération, un canton, une ville, une commune ou les Chemins de fer fédéraux. Il ne contient pas le mot « passerelle » et ne nomme pas les agents municipaux genevois. Genève n’y figure que comme police cantonale, parmi les signataires.",
     ],
@@ -579,16 +579,11 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
       "Le site du SPMG écrit que l’UPMG et le SPMG fusionnent en 2022 pour unir leurs forces. Il ne donne ni le jour, ni la forme juridique de cette fusion.",
     detail: [
       "Le site du Syndicat des polices municipales genevoises écrit, sous l’année 2022 : « Le syndicat UPMG et le syndicat SPMG fusionnant afin d’unir leurs forces dans la lutte syndicale. » La phrase ne donne pas de jour. Elle ne dit pas si l’une des deux organisations a été dissoute, ni sous quel nom l’activité s’est poursuivie.",
-      "Aucune publication du registre du commerce n’a été lue qui décrirait cette fusion. Le rapport M-1407 A, daté du 2 juin 2022, nomme encore le SPMG et l’UPMG comme deux représentants de la profession. Cette mention ne date pas la fusion et ne la contredit pas, faute de jour sur le site du syndicat.",
     ],
     sources: [
       {
         label: "Site du SPMG, historique",
         href: "https://policemunicipale.ch/",
-      },
-      {
-        label: "Rapport M-1407 A",
-        href: "https://www.geneve.ch/sites/default/files/filecm/CM/objets/M-1407-176/rapports/M-1407%2520A.pdf",
       },
     ],
   },
@@ -708,7 +703,7 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
       "La motion M 3148 invite notamment à déléguer des missions de proximité aux polices municipales. Au 20 décembre 2026, l’audition demandée par le SPMG n’a pas encore eu lieu.",
     detail: [
       "La motion M 3148, « Redonnons à la police les moyens de sa mission », déposée le 12 août 2025, invite le Conseil d’État à plusieurs mesures sur la police cantonale. L’une d’elles est de planifier la délégation des missions de proximité aux polices municipales, en redéfinissant le rôle de la police de proximité cantonale. Le 28 août 2025, le Grand Conseil l’a renvoyée à la commission judiciaire et de la police.",
-      "Le syndicat SPMG a demandé à être auditionné sur cette motion. Au 20 décembre 2026, cette audition n’a pas encore eu lieu. Ce suivi syndical n’apparaît pas dans les sources parlementaires publiques consultées. La motion est toujours en commission. Aucun rapport n’est publié. Une demande d’audition n’est pas une audition tenue.",
+      "Le syndicat SPMG a demandé à être auditionné sur cette motion. Au 20 décembre 2026, cette audition n’a pas encore eu lieu. La motion est toujours en commission. Aucun rapport n’est publié. Une demande d’audition n’est pas une audition tenue.",
     ],
     sources: [
       {
@@ -767,7 +762,7 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
     summary:
       "Sur la pétition P 2259, la commission des pétitions du Grand Conseil auditionne le président et le vice-président du syndicat.",
     detail: [
-      "Le rapport P 2259-A indique que la commission des pétitions a d’abord auditionné Damien Menetrey, président du syndicat des polices municipales, David Pastanella, vice-président, et Alexandre Follonier, pétitionnaires. Le corps du rapport titre ce compte rendu « Séance du 12 janvier 2026 ». L’introduction du même rapport indique que la commission a siégé les 19 janvier, 20 avril et 4 mai 2026. Les deux dates figurent dans le rapport. Elles ne sont pas conciliées ici.",
+      "Le rapport P 2259-A indique que la commission des pétitions a d’abord auditionné Damien Menetrey, président du syndicat des polices municipales, David Pastanella, vice-président, et Alexandre Follonier, pétitionnaires. Le corps du rapport titre ce compte rendu « Séance du 12 janvier 2026 ». L’introduction du même rapport indique que la commission a siégé les 19 janvier, 20 avril et 4 mai 2026. Les deux dates figurent dans le rapport.",
       "La pétition P 2259 demande notamment le brevet fédéral, des moyens de défense adéquats et des véhicules prioritaires. Selon la restitution, le président a notamment indiqué que le but de la pétition était de sensibiliser aux problèmes rencontrés par les polices municipales, et qu’un brevet fédéral était nécessaire pour garantir la mobilité des agents. Le rapport restitue l’audition. Il n’en donne pas une transcription mot à mot.",
     ],
     sources: [
