@@ -25,6 +25,7 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 | `/` | Accueil — présentation & historique |
 | `/parcours` | Timeline interactive du parcours syndical |
 | `/communications` | Liste des articles |
+| `/communications-apercu` | Liste d’aperçu : titre, sous-titre, lien externe |
 | `/communications/[slug]` | Article |
 | `/comite` | Comité |
 | `/partenaires` | Partenaires |
