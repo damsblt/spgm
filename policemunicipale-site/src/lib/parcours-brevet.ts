@@ -12,6 +12,11 @@ const ARRET = {
   href: "https://jurispub.admin.ch/publiws/download?decisionId=4b68d34c-eb97-4810-9892-b8649177aac2",
 };
 
+const DECISION_SEFRI = {
+  label: "Décision du SEFRI, 15 septembre 2026",
+  href: "/documents/decision-sefri-15-septembre-2026.pdf",
+};
+
 export const PARCOURS_BREVET_STEPS: ParcoursBrevetStep[] = [
   {
     id: "demande-2020",
@@ -64,13 +69,14 @@ export const PARCOURS_BREVET_STEPS: ParcoursBrevetStep[] = [
     sources: [ARRET],
   },
   {
-    id: "suite-non-documentee",
-    dateLabel: "Après le 29 août 2024",
-    title: "Aucune décision du SEFRI n’a été trouvée après ce renvoi",
-    undocumented: true,
+    id: "sefri-2026",
+    dateLabel: "15 septembre 2026",
+    title: "Le SEFRI admet le recours et renvoie la cause à la CoPa",
     paragraphs: [
-      "Aucune décision du SEFRI après ce renvoi n’a été trouvée.",
-      "Les étapes suivantes ne sont pas documentées : une demande du SEFRI à la Commission paritaire, un refus de celle-ci, et une décision d’un organe nommé CEFRI. Elles ne sont pas présentées ici comme des faits.",
+      "Le 15 septembre 2026, le SEFRI admet le recours formé par le Syndicat des Polices Municipales Genevoises. Il annule la décision de la CoPa du 31 janvier 2022.",
+      "Le dispositif dit : « La cause est renvoyé à la CoPa pour qu’elle se prononce sur les demandes spécifiques du recourant, et qu’elle entre en discussion si nécessaire sur ces éléments. » La décision n’accorde pas le brevet. Elle ne fixe aucun délai à la CoPa pour se prononcer.",
+      "La décision indique que la CoPa avait été invitée à se prononcer sur les griefs du recours et avait refusé de prendre position.",
     ],
+    sources: [DECISION_SEFRI],
   },
 ];
