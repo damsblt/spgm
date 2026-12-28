@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ExternalLink } from "@/components/ExternalLink";
 import {
   externalCommunicationHref,
+  formatDateFr,
   getAllArticles,
   publishedSubtitle,
 } from "@/lib/content";
@@ -30,6 +31,9 @@ export default function CommunicationsPreviewPage() {
             const subtitle = publishedSubtitle(article.body);
             return (
               <article key={article.slug} className="comm-preview-item">
+                {article.date ? (
+                  <time dateTime={article.date}>{formatDateFr(article.date)}</time>
+                ) : null}
                 <h2>{article.title}</h2>
                 {subtitle ? <p>{subtitle}</p> : null}
                 {href ? (
