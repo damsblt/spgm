@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { ExternalLink } from "@/components/ExternalLink";
 import {
   externalCommunicationHref,
@@ -29,16 +30,36 @@ export default function CommunicationsPreviewPage() {
           {articles.map((article) => {
             const href = externalCommunicationHref(article);
             const subtitle = publishedSubtitle(article.body);
+            const showPhoto =
+              article.slug === "au-service-de-la-population-genevoise" &&
+              !article.featuredImageFallback;
             return (
-              <article key={article.slug} className="comm-preview-item">
-                {article.date ? (
-                  <time dateTime={article.date}>{formatDateFr(article.date)}</time>
+              <article
+                key={article.slug}
+                className={`comm-preview-item${
+                  showPhoto ? " comm-preview-item--media" : ""
+                }`}
+              >
+                {showPhoto ? (
+                  <div className="comm-preview-item__media">
+                    <Image
+                      src={article.featuredImage}
+                      alt="Damien Menetrey, président du SPMG, interviewé par Radio Lac"
+                      width={640}
+                      height={360}
+                    />
+                  </div>
                 ) : null}
-                <h2>{article.title}</h2>
-                {subtitle ? <p>{subtitle}</p> : null}
-                {href ? (
-                  <ExternalLink href={href}>Découvrir l’article</ExternalLink>
-                ) : null}
+                <div className="comm-preview-item__body">
+                  {article.date ? (
+                    <time dateTime={article.date}>{formatDateFr(article.date)}</time>
+                  ) : null}
+                  <h2>{article.title}</h2>
+                  {subtitle ? <p>{subtitle}</p> : null}
+                  {href ? (
+                    <ExternalLink href={href}>Découvrir l’article</ExternalLink>
+                  ) : null}
+                </div>
               </article>
             );
           })}

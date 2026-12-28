@@ -5,6 +5,8 @@
 
 ---
 
+![Damien Menetrey, président du SPMG, interviewé par Radio Lac](../images/radio-lac-interview-president-2019.jpg)
+
 Le SPMG met en avant une séquence de terrain des polices municipales genevoises, illustrant la mission de proximité au service de la population.
 
 <div class="fb-embed">
