@@ -668,6 +668,27 @@ export const PARCOURS_EVENTS: ParcoursEvent[] = [
     ],
   },
   {
+    id: "sefri-2026",
+    sortDate: "2026-09-15",
+    dateLabel: "15 septembre 2026",
+    year: "2026",
+    kind: "administratif",
+    title: "Le SEFRI renvoie la cause à la Commission paritaire",
+    summary:
+      "Le recours du SPMG est admis. La décision de la CoPa du 31 janvier 2022 est annulée. La cause est renvoyée à la CoPa pour qu’elle se prononce. Le brevet n’est pas accordé.",
+    detail: [
+      "Le 15 septembre 2026, le Secrétariat d’État à la formation, à la recherche et à l’innovation a rendu une décision sur le recours du Syndicat des polices municipales genevoises. Le recours est admis. La décision de la Commission paritaire des polices suisses du 31 janvier 2022 est annulée.",
+      "Le dispositif dit : « La cause est renvoyé à la CoPa pour qu’elle se prononce sur les demandes spécifiques du recourant, et qu’elle entre en discussion si nécessaire sur ces éléments. » La décision n’accorde pas le brevet fédéral. Elle ne fixe aucun délai à la CoPa pour se prononcer.",
+      "La décision indique que la CoPa avait été invitée à se prononcer et avait refusé de prendre position. Une indemnité de 2 000 francs, TVA comprise, est mise à la charge de la CoPa et allouée au recourant. La décision peut faire l’objet d’un recours au Tribunal administratif fédéral dans les trente jours dès sa notification.",
+    ],
+    sources: [
+      {
+        label: "Décision du SEFRI, 15 septembre 2026",
+        href: "/documents/decision-sefri-15-septembre-2026.pdf",
+      },
+    ],
+  },
+  {
     id: "pl-13613-13616",
     sortDate: "2025-04-10",
     dateLabel: "10 avril 2025",
