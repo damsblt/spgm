@@ -290,7 +290,9 @@ export function getAllArticles(): ArticleMeta[] {
   return articles.sort((a, b) => {
     const da = a.date ?? "";
     const db = b.date ?? "";
-    return db.localeCompare(da);
+    const byDate = db.localeCompare(da);
+    if (byDate !== 0) return byDate;
+    return a.title.localeCompare(b.title, "fr");
   });
 }
 
