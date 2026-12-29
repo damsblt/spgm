@@ -502,6 +502,18 @@ img {
   font-size: 0.95rem;
 }
 
+.form-card {
+  grid-template-rows: 1fr;
+}
+
+.form-card .article-card__body {
+  padding: 1.25rem 1.35rem 1.4rem;
+}
+
+.article-card .form-card__action {
+  margin-top: 0.95rem;
+}
+
 .article-external {
   margin: 1.75rem 0 0;
 }

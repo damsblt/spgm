@@ -21,15 +21,11 @@ export default function FormulairesPage() {
       <section className="section">
         <div className="article-list">
           {FORM_DEFINITIONS.map((form) => (
-            <article
-              key={form.slug}
-              className="article-card"
-              style={{ gridTemplateColumns: "1fr" }}
-            >
-              <div>
+            <article key={form.slug} className="article-card form-card">
+              <div className="article-card__body">
                 <h3>{form.shortTitle}</h3>
                 <p>{form.description}</p>
-                <p style={{ marginTop: "0.85rem" }}>
+                <p className="form-card__action">
                   <Link className="btn btn--solid" href={`/formulaires/${form.slug}`}>
                     Remplir le formulaire
                   </Link>
