@@ -20,6 +20,10 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 
 ## Éditer le contenu
 
+Ouvrir `/edition`. L’éditeur demande `EDITOR_PASSWORD`. Ce mot de passe est distinct de celui de l’espace membres. Sans `EDITOR_PASSWORD`, la page reste fermée et un visiteur ne peut pas enregistrer de modification.
+
+Après connexion, choisir une page, modifier les champs, puis Enregistrer. L’enregistrement réécrit le fichier Markdown correspondant dans `content/`. Recharger la page publique pour voir le texte enregistré.
+
 Les textes visibles des pages suivantes se lisent dans `content/` :
 
 | Page | Fichier |
@@ -86,6 +90,7 @@ Sans ces variables, le site build toujours ; l’envoi renvoie un message d’er
 ```bash
 cp .env.example .env.local
 # éditer MEMBERS_PASSWORD=...  (ou ESPACE_MEMBRES_PASSWORD=...)
+# éditer EDITOR_PASSWORD=... pour /edition
 # et SMTP_* pour les formulaires
 ```
 
