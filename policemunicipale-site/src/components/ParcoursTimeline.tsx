@@ -4,8 +4,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ExternalLink } from "@/components/ExternalLink";
 import { isPolicemunicipaleHref } from "@/lib/links";
 import {
-  PARCOURS_EVENTS,
-  PARCOURS_KINDS,
   kindLabel,
   type ParcoursEvent,
   type ParcoursKind,
@@ -13,17 +11,21 @@ import {
 
 type Filter = "tous" | ParcoursKind;
 
+type KindOption = { id: ParcoursKind; label: string };
+
 function EventDetail({
   event,
   hint,
+  kinds,
 }: {
   event: ParcoursEvent;
   hint: string;
+  kinds: KindOption[];
 }) {
   return (
     <>
       <p className="parcours-detail__kicker">
-        {event.dateLabel} · {kindLabel(event.kind)}
+        {event.dateLabel} · {kindLabel(event.kind, kinds)}
       </p>
       <h2>{event.title}</h2>
       {event.detail.map((paragraph) => (
@@ -46,9 +48,15 @@ function EventDetail({
   );
 }
 
-export function ParcoursTimeline() {
+export function ParcoursTimeline({
+  events: allEvents,
+  kinds,
+}: {
+  events: ParcoursEvent[];
+  kinds: KindOption[];
+}) {
   const [filter, setFilter] = useState<Filter>("tous");
-  const [activeId, setActiveId] = useState(PARCOURS_EVENTS[0]?.id ?? "");
+  const [activeId, setActiveId] = useState(allEvents[0]?.id ?? "");
   const [pinnedId, setPinnedId] = useState<string | null>(null);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const skipScroll = useRef(true);
@@ -56,10 +64,10 @@ export function ParcoursTimeline() {
   const events = useMemo(() => {
     const list =
       filter === "tous"
-        ? [...PARCOURS_EVENTS]
-        : PARCOURS_EVENTS.filter((event) => event.kind === filter);
+        ? [...allEvents]
+        : allEvents.filter((event) => event.kind === filter);
     return list.sort((a, b) => a.sortDate.localeCompare(b.sortDate));
-  }, [filter]);
+  }, [allEvents, filter]);
 
   const years = useMemo(() => {
     const seen = new Set<string>();
@@ -141,7 +149,7 @@ export function ParcoursTimeline() {
           >
             Tous
           </button>
-          {PARCOURS_KINDS.map((kind) => (
+          {kinds.map((kind) => (
             <button
               key={kind.id}
               type="button"
@@ -191,7 +199,7 @@ export function ParcoursTimeline() {
       </ol>
 
       <ul className="parcours-legend">
-        {PARCOURS_KINDS.map((kind) => (
+        {kinds.map((kind) => (
           <li key={kind.id}>
             <span className={`parcours-swatch parcours-swatch--${kind.id}`} />
             {kind.label}
@@ -228,7 +236,7 @@ export function ParcoursTimeline() {
                   <span
                     className={`parcours-item__kind parcours-item__kind--${event.kind}`}
                   >
-                    {kindLabel(event.kind)}
+                    {kindLabel(event.kind, kinds)}
                   </span>
                   <span className="parcours-item__title">{event.title}</span>
                   <span className="parcours-item__summary">{event.summary}</span>
@@ -240,6 +248,7 @@ export function ParcoursTimeline() {
                   >
                     <EventDetail
                       event={event}
+                      kinds={kinds}
                       hint="Touchez une autre étape pour en lire le détail. Précédent et Suivant suivent l’ordre chronologique."
                     />
                   </div>
@@ -257,6 +266,7 @@ export function ParcoursTimeline() {
           >
             <EventDetail
               event={preview}
+              kinds={kinds}
               hint="Survolez une étape pour en lire le détail, ou cliquez pour la fixer. Les flèches du clavier passent à l’étape précédente ou suivante."
             />
           </aside>

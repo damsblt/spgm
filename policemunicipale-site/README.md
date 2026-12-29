@@ -18,6 +18,26 @@ Ouvrir [http://localhost:3000](http://localhost:3000).
 - Contenu Markdown dans `content/`
 - Images dans `public/images/`
 
+## Éditer le contenu
+
+Les textes visibles des pages suivantes se lisent dans `content/` :
+
+| Page | Fichier |
+| --- | --- |
+| `/` | `content/accueil.md` |
+| `/comite` | `content/comite.md` |
+| `/contact` | `content/contact.md` |
+| `/medias` | `content/medias.md` |
+| `/parcours` | `content/parcours.md` |
+| Pied de page | `content/pied-de-page.md` |
+| `/communications` et articles | `content/communications/*.md` |
+| `/mentions` | `content/copyright-spmg.md` |
+| `/espace-membres` | `content/espace-membres/index.md` |
+
+Les fichiers `presentation-historique.md` et `le-comite.md` sont l’ancien export WordPress. Les pages actuelles lisent `accueil.md` et `comite.md`.
+
+Conserver les titres de section (`##`, `###`) et les lignes de classement de `parcours.md` (`Identifiant`, `Date`, `Tri`, `Année`, `Type`). Après modification, reconstruire le site.
+
 ## Pages
 
 | Route | Contenu |

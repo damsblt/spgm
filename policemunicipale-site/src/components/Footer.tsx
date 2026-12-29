@@ -1,30 +1,31 @@
 import Link from "next/link";
+import { getFooterContent } from "@/lib/pages";
 
 export function Footer() {
+  const footer = getFooterContent();
+
   return (
     <footer className="site-footer">
       <div className="site-footer__inner">
         <div>
-          <p className="site-footer__brand">SPMG</p>
+          <p className="site-footer__brand">{footer.brand}</p>
           <p>
-            Syndicat des Polices Municipales Genevoises
+            {footer.organisation}
             <br />
-            Case postale — 1211 Genève 2
+            {footer.address}
           </p>
         </div>
         <div className="site-footer__links">
-          <Link href="/contact">Contact</Link>
-          <Link href="/formulaires">Adhésion</Link>
-          <Link href="/espace-membres">Espace membres</Link>
-          <Link href="/mentions">Mentions légales</Link>
-          <a className="btn btn--ghost" href="mailto:info@policemunicipale.ch">
-            info@policemunicipale.ch
+          {footer.links.map((link) => (
+            <Link key={link.href} href={link.href}>
+              {link.label}
+            </Link>
+          ))}
+          <a className="btn btn--ghost" href={footer.email.href}>
+            {footer.email.label}
           </a>
         </div>
-        <p className="site-footer__note">
-          Brouillon local — contenu exporté de policemunicipale.ch. Hors
-          production.
-        </p>
+        <p className="site-footer__note">{footer.note}</p>
       </div>
     </footer>
   );
