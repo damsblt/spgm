@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { isPolicemunicipaleHref } from "@/lib/links";
 
 type Props = {
   href: string;
@@ -7,6 +8,10 @@ type Props = {
 };
 
 export function ExternalLink({ href, children, className }: Props) {
+  if (isPolicemunicipaleHref(href)) {
+    return <>{children}</>;
+  }
+
   const classes = [
     "btn",
     className?.includes("btn--") ? null : "btn--solid",

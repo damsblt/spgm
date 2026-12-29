@@ -1,7 +1,11 @@
 import { remark } from "remark";
 import remarkGfm from "remark-gfm";
 import remarkHtml from "remark-html";
-import { isExternalHref, isMailOrTelHref } from "@/lib/links";
+import {
+  isExternalHref,
+  isMailOrTelHref,
+  isPolicemunicipaleHref,
+} from "@/lib/links";
 
 function decodeHref(href: string): string {
   return href
@@ -35,6 +39,10 @@ export function rewriteOutboundLinks(html: string): string {
 
       const href = decodeHref(hrefMatch[2]);
       let attrs = rawAttrs;
+
+      if (isPolicemunicipaleHref(href)) {
+        return inner;
+      }
 
       if (isExternalHref(href)) {
         attrs = stripAttr(attrs, "target");

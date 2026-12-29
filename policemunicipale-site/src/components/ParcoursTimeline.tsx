@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ExternalLink } from "@/components/ExternalLink";
+import { isPolicemunicipaleHref } from "@/lib/links";
 import {
   PARCOURS_EVENTS,
   PARCOURS_KINDS,
@@ -28,13 +29,16 @@ function EventDetail({
       {event.detail.map((paragraph) => (
         <p key={paragraph}>{paragraph}</p>
       ))}
-      {event.sources && event.sources.length > 0 ? (
+      {event.sources &&
+      event.sources.some((source) => !isPolicemunicipaleHref(source.href)) ? (
         <ul className="parcours-detail__sources">
-          {event.sources.map((source) => (
-            <li key={source.href}>
-              <ExternalLink href={source.href}>{source.label}</ExternalLink>
-            </li>
-          ))}
+          {event.sources
+            .filter((source) => !isPolicemunicipaleHref(source.href))
+            .map((source) => (
+              <li key={source.href}>
+                <ExternalLink href={source.href}>{source.label}</ExternalLink>
+              </li>
+            ))}
         </ul>
       ) : null}
       <p className="parcours-detail__hint">{hint}</p>

@@ -1,6 +1,7 @@
 # Deux malfrats tirent sur la police municipale De Plan-les-Ouates
 
 **Source:** https://policemunicipale.ch/deux-malfrats-tirent-sur-la-police-municipale-de-plan-les-ouates/
+**Article:** https://www.20min.ch/fr/story/deux-malfrats-tirent-sur-la-police-municipale-216583016941
 **Date:** 2019-03-31
 
 ---

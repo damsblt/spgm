@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { isExternalHref } from "@/lib/links";
+import { isExternalHref, isPolicemunicipaleHref } from "@/lib/links";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const COMMUNICATIONS_DIR = path.join(CONTENT_DIR, "communications");
@@ -106,12 +106,20 @@ function urlsInBody(markdown: string): string[] {
   return matches.map((url) => url.replace(/[.,;]+$/, ""));
 }
 
+function usableExternalUrl(url: string | undefined): string | undefined {
+  if (!url) return undefined;
+  const href = unwrapFacebookEmbed(stripTrailingQuotes(url));
+  if (!isExternalHref(href) || isPolicemunicipaleHref(href)) return undefined;
+  return href;
+}
+
 export function resolveExternalArticleUrl(article: {
   source?: string;
   articleUrl?: string;
   body: string;
 }): string | undefined {
-  if (article.articleUrl) return article.articleUrl;
+  const fromArticle = usableExternalUrl(article.articleUrl);
+  if (fromArticle) return fromArticle;
 
   const urls = urlsInBody(article.body);
   const press = urls.find((url) => {
@@ -119,8 +127,7 @@ export function resolveExternalArticleUrl(article: {
     return Boolean(host) && host !== "policemunicipale.ch";
   });
   if (press) return press;
-  if (article.source) return article.source;
-  return urls[0];
+  return usableExternalUrl(article.source);
 }
 
 function plainPublishedText(markdown: string): string {
@@ -226,9 +233,8 @@ export function externalCommunicationHref(article: {
   source?: string;
 }): string | undefined {
   for (const candidate of [article.articleUrl, article.source]) {
-    if (!candidate) continue;
-    const href = unwrapFacebookEmbed(stripTrailingQuotes(candidate));
-    if (isExternalHref(href)) return href;
+    const href = usableExternalUrl(candidate);
+    if (href) return href;
   }
   return undefined;
 }
