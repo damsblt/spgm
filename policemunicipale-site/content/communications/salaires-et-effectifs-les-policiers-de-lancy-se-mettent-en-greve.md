@@ -6,7 +6,7 @@
 
 ---
 
-![Véhicule de la police municipale](../images/lancy-greve-lemanbleu.jpg)
+![Agent de la police municipale de la Ville de Lancy](../images/lancy-greve-lemanbleu.jpg)
 
 Léman Bleu rapporte, le 9 décembre 2026, que la grogne monte au sein de la police municipale de Lancy. Les agents ont voté à l’unanimité une grève de durée indéterminée. Deux premières actions sont annoncées les 16 et 24 décembre. En cause: des pertes salariales dénoncées par le syndicat, ainsi que des effectifs opérationnels en diminution. Le Conseil administratif conteste ces critiques et assure que certains policiers pourraient même gagner davantage avec le nouveau système d’indemnités.
 
