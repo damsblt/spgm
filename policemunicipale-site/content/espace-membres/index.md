@@ -175,7 +175,7 @@
 
 ### [Annonce de l’État de Genève concernant le métier](/espace-membres/documents/Assistant-de-sécurité-publique-_-Assistante-de-sécurité-publique-_-Formation-ge.ch_.pdf)
 
-### [10 mars 2016 Courriel au chef de service concernant la réévaluation de fonction et les nuisances spécifiques](http://policemunicipale.ch/media/email-au-chef-de-service-10-03-16/)
+### 10 mars 2016 Courriel au chef de service concernant la réévaluation de fonction et les nuisances spécifiques
 
 ### [15 mars 2016 Lettre au Conseiller d’Etat P. Maudet concernant l’avenir des agents de la police municipale](/espace-membres/documents/Lettre-à-MAUDET-01-2016.pdf)
 
@@ -191,7 +191,7 @@
 
 ### [-Lettre SPMG UPMG au Grand Conseil concernant BFP 23.10.15](/espace-membres/documents/Lettre-SPMG-UPMG-au-grand-conseil-concernant-BFP-23.10.15-.pdf)
 
-### [-Réponse courrier du 12 mars Maudet 12.03.15](http://policemunicipale.ch/wp-content/uploads/2016/03/Réponse-courrier-du-12-mars-Maudet-12.03.15.pdf)
+### -Réponse courrier du 12 mars Maudet 12.03.15
 
 ### [-Lettre P. Maudet votation Lpol 08.03.2015](/espace-membres/documents/Lettre-Maudet-votation-Lpol-08.03.2015.pdf)
 

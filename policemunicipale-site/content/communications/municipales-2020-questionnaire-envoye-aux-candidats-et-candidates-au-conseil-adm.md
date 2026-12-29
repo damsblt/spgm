@@ -13,24 +13,24 @@
 
 ## ________________________________________
 
-[Pierre BAYENET – EAG](https://policemunicipale.ch/wp-content/uploads/2020/03/Pierre-BAYENET.pdf)
+Pierre BAYENET – EAG
 
-[Alfonso GOMEZ – Les Verts](https://policemunicipale.ch/wp-content/uploads/2020/03/Alfonso-GOMEZ.pdf)
+Alfonso GOMEZ – Les Verts
 
-[Frédérique PERLER – Les Verts](https://policemunicipale.ch/wp-content/uploads/2020/03/Frédérique-PERLER.pdf)
+Frédérique PERLER – Les Verts
 
-[Daniel SORMANNI – MCG](https://policemunicipale.ch/wp-content/uploads/2020/03/Daniel-SORMANNI.pdf)
+Daniel SORMANNI – MCG
 
-[Alia CHAKER-MANGEAT – PDC](https://policemunicipale.ch/wp-content/uploads/2020/03/Alia-CHAKER-MANGEAT_PDC.pdf)
+Alia CHAKER-MANGEAT – PDC
 
-[Simon BRANDT – PLR](https://policemunicipale.ch/wp-content/uploads/2020/03/Simon-BRANDT.pdf)
+Simon BRANDT – PLR
 
-[Christina KITSOS – PS](https://policemunicipale.ch/wp-content/uploads/2020/03/Christina-KITSOS.pdf)
+Christina KITSOS – PS
 
-[Sami KANAAN – PS](https://policemunicipale.ch/wp-content/uploads/2020/03/Sami-KANAAN.pdf)
+Sami KANAAN – PS
 
-[Christo IVANOV – UDC](https://policemunicipale.ch/wp-content/uploads/2020/03/Christo-IVANOV.pdf)
+Christo IVANOV – UDC
 
-[Pascal ALTENBACH – UDC](https://policemunicipale.ch/wp-content/uploads/2020/03/Pascal-ALTENBACH.pdf)
+Pascal ALTENBACH – UDC
 
-[Susanne AMSLER – Vert’libéraux](https://policemunicipale.ch/wp-content/uploads/2020/03/Susanne-AMSLER.pdf)
+Susanne AMSLER – Vert’libéraux

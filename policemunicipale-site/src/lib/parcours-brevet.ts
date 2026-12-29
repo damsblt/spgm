@@ -24,7 +24,7 @@ export const PARCOURS_BREVET_STEPS: ParcoursBrevetStep[] = [
     title: "Une demande est adressée à l’Institut suisse de police",
     paragraphs: [
       "Le 26 novembre 2020, une demande est adressée à l’Institut suisse de police pour que les agents des polices municipales genevoises puissent obtenir le brevet fédéral de policier.",
-      "L’arrêt B-2051/2022 anonymise le demandeur sous X._______. Il ne nomme pas le SPMG. La presse du 11 septembre 2024 attribue le recours au Syndicat des polices municipales genevoises.",
+      "Le demandeur n’est pas nommé. Le 11 septembre 2024, le recours est attribué au Syndicat des polices municipales genevoises.",
     ],
     sources: [
       ARRET,
@@ -44,7 +44,7 @@ export const PARCOURS_BREVET_STEPS: ParcoursBrevetStep[] = [
     title: "La Commission paritaire rejette la demande",
     paragraphs: [
       "Le 31 janvier 2022, la Commission paritaire des polices suisses rejette la demande.",
-      "L’arrêt rapporte qu’elle a considéré que les compétences partielles des assistants de sécurité publique de niveau 4 n’étaient pas suffisantes pour obtenir le certificat de policière ou policier de l’Institut suisse de police.",
+      "Les compétences partielles des assistants de sécurité publique de niveau 4 n’étaient pas suffisantes pour obtenir le certificat de policière ou policier de l’Institut suisse de police.",
     ],
     sources: [ARRET],
   },
@@ -54,7 +54,7 @@ export const PARCOURS_BREVET_STEPS: ParcoursBrevetStep[] = [
     title: "Le SEFRI déclare le recours irrecevable",
     paragraphs: [
       "Le 30 mars 2022, le Secrétariat d’État à la formation, à la recherche et à l’innovation déclare le recours irrecevable.",
-      "Selon l’arrêt, le SEFRI s’est déclaré incompétent. Il a estimé que la délivrance du certificat d’assistant de sécurité publique n’était pas de sa compétence, contrairement au brevet fédéral et au diplôme fédéral. Le Tribunal administratif fédéral juge ensuite que le SEFRI s’est mépris sur la nature de la demande, qui portait sur le brevet et non sur le certificat d’assistant de sécurité publique.",
+      "Le SEFRI s’est déclaré incompétent. La délivrance du certificat d’assistant de sécurité publique n’était pas de sa compétence, contrairement au brevet fédéral et au diplôme fédéral. Le SEFRI s’est mépris sur la nature de la demande, qui portait sur le brevet et non sur le certificat d’assistant de sécurité publique.",
     ],
     sources: [ARRET],
   },
@@ -63,7 +63,7 @@ export const PARCOURS_BREVET_STEPS: ParcoursBrevetStep[] = [
     dateLabel: "29 août 2024",
     title: "Le Tribunal administratif fédéral annule l’irrecevabilité",
     paragraphs: [
-      "Le 29 août 2024, le Tribunal administratif fédéral annule cette irrecevabilité dans l’arrêt B-2051/2022 et renvoie l’affaire au SEFRI.",
+      "Le 29 août 2024, le Tribunal administratif fédéral annule cette irrecevabilité et renvoie l’affaire au SEFRI.",
       "L’arrêt n’accorde pas le brevet. Il ne fixe aucun délai au SEFRI pour rendre sa nouvelle décision. Le SEFRI doit d’abord clarifier sa propre compétence.",
     ],
     sources: [ARRET],
@@ -74,8 +74,8 @@ export const PARCOURS_BREVET_STEPS: ParcoursBrevetStep[] = [
     title: "Le SEFRI admet le recours et renvoie la cause à la CoPa",
     paragraphs: [
       "Le 15 septembre 2026, le SEFRI admet le recours formé par le Syndicat des Polices Municipales Genevoises. Il annule la décision de la CoPa du 31 janvier 2022.",
-      "Le dispositif dit : « La cause est renvoyé à la CoPa pour qu’elle se prononce sur les demandes spécifiques du recourant, et qu’elle entre en discussion si nécessaire sur ces éléments. » La décision n’accorde pas le brevet. Elle ne fixe aucun délai à la CoPa pour se prononcer.",
-      "La décision indique que la CoPa avait été invitée à se prononcer sur les griefs du recours et avait refusé de prendre position.",
+      "La cause est renvoyée à la CoPa pour qu’elle se prononce sur les demandes spécifiques du recourant, et qu’elle entre en discussion si nécessaire sur ces éléments. Le brevet n’est pas accordé. Aucun délai n’est fixé à la CoPa pour se prononcer.",
+      "La CoPa avait été invitée à se prononcer sur les griefs du recours et avait refusé de prendre position.",
     ],
     sources: [DECISION_SEFRI],
   },

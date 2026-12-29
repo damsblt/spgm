@@ -1,4 +1,5 @@
 import { ExternalLink } from "@/components/ExternalLink";
+import { isPolicemunicipaleHref } from "@/lib/links";
 import { PARCOURS_BREVET_STEPS } from "@/lib/parcours-brevet";
 
 function withCaseNumber(text: string) {
@@ -37,15 +38,20 @@ export function ParcoursBrevetChronologie() {
             {step.paragraphs.map((paragraph) => (
               <p key={paragraph}>{withCaseNumber(paragraph)}</p>
             ))}
-            {step.sources && step.sources.length > 0 ? (
+            {step.sources &&
+            step.sources.some(
+              (source) => !isPolicemunicipaleHref(source.href),
+            ) ? (
               <ul className="parcours-detail__sources">
-                {step.sources.map((source) => (
-                  <li key={source.href}>
-                    <ExternalLink href={source.href}>
-                      <span>{withCaseNumber(source.label)}</span>
-                    </ExternalLink>
-                  </li>
-                ))}
+                {step.sources
+                  .filter((source) => !isPolicemunicipaleHref(source.href))
+                  .map((source) => (
+                    <li key={source.href}>
+                      <ExternalLink href={source.href}>
+                        <span>{withCaseNumber(source.label)}</span>
+                      </ExternalLink>
+                    </li>
+                  ))}
               </ul>
             ) : null}
           </article>
