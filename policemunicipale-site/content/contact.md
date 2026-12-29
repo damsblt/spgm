@@ -1,17 +1,15 @@
 # Contact
 
-**Source:** https://policemunicipale.ch/contact/
+Écrivez au Syndicat des Polices Municipales Genevoises.
 
----
+## Adresse
 
-### Adresse:
+**Syndicat des Polices Municipales Genevoises**
 
-### Syndicat des Polices Municipales Genevoises
+Case postale
 
-### Case postale
+1211 Genève 2
 
-### 1211 Genève 2
+## Courriel
 
-### Courriel :
-
-### [info@policemunicipale.ch](mailto:info@policemunicipale.ch)
+[info@policemunicipale.ch](mailto:info@policemunicipale.ch)
