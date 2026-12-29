@@ -3,20 +3,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "@/components/ExternalLink";
 import { MarkdownBody } from "@/components/MarkdownBody";
-import {
-  formatDateFr,
-  getAllArticles,
-  getArticle,
-} from "@/lib/content";
+import { formatDateFr, getArticle } from "@/lib/content";
 import { markdownToHtml } from "@/lib/markdown";
 
 type Props = {
   params: Promise<{ slug: string }>;
 };
 
-export async function generateStaticParams() {
-  return getAllArticles().map((article) => ({ slug: article.slug }));
-}
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
