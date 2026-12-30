@@ -580,6 +580,12 @@ img {
   font-size: 0.98rem;
 }
 
+.comm-preview-item .btn {
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
 .meta-row {
   display: flex;
   flex-wrap: wrap;
