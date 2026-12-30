@@ -23,6 +23,7 @@ export type ArticleMeta = {
   excerpt: string;
   body: string;
   featuredImage: string;
+  featuredImageAlt: string;
   featuredImageFallback: boolean;
 };
 
@@ -87,9 +88,12 @@ function rewriteImagePaths(markdown: string): string {
     .replace(/\]\(images\//g, "](/images/");
 }
 
-function firstImage(markdown: string): string | undefined {
-  const match = markdown.match(/!\[[^\]]*\]\((\/images\/[^)]+)\)/);
-  return match?.[1];
+function firstImage(
+  markdown: string,
+): { src: string; alt: string } | undefined {
+  const match = markdown.match(/!\[([^\]]*)\]\((\/images\/[^)]+)\)/);
+  if (!match) return undefined;
+  return { alt: match[1], src: match[2] };
 }
 
 function hostOf(url: string): string {
@@ -288,7 +292,8 @@ export function getAllArticles(): ArticleMeta[] {
       }),
       body,
       excerpt: excerptFrom(body),
-      featuredImage: ownImage ?? FALLBACK_FEATURED_IMAGE,
+      featuredImage: ownImage?.src ?? FALLBACK_FEATURED_IMAGE,
+      featuredImageAlt: ownImage?.alt ?? "",
       featuredImageFallback: !ownImage,
     } satisfies ArticleMeta;
   });
