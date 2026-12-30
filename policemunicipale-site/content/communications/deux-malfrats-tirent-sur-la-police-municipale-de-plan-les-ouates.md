@@ -6,6 +6,8 @@
 
 ---
 
+![Station-service Tamoil au bord d’une route, avec des véhicules aux plaques floutées](../images/vignette-plan-les-ouates.jpg)
+
 17.01.2019
 
 Les malfrats ont braqué la station-service Tamoil située à droite de la route de Saint-Julien. (Photo: Google)**o**
