@@ -5,6 +5,8 @@
 
 ---
 
+![Deux agents de la police municipale maîtrisent une personne au sol lors d’un exercice d’entraînement](../images/vignette-engagement-quotidien.jpg)
+
 Le SPMG met en avant le travail de terrain des agents de police municipale genevois, au service de la population au quotidien.
 
 <div class="fb-embed">
