@@ -33,7 +33,9 @@ export default function CommunicationsPage() {
             const showPhoto =
               (article.slug === "au-service-de-la-population-genevoise" ||
                 article.slug ===
-                  "pas-jouer-aux-cowboys-mais-juste-se-proteger") &&
+                  "pas-jouer-aux-cowboys-mais-juste-se-proteger" ||
+                article.slug ===
+                  "geneve-un-fourgon-fonce-sur-des-policiers-municipaux") &&
               !article.featuredImageFallback;
             return (
               <article
