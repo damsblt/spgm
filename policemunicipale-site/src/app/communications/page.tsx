@@ -40,7 +40,9 @@ export default function CommunicationsPage() {
                 article.slug ===
                   "engagement-au-quotidien-des-polices-municipales" ||
                 article.slug ===
-                  "11-04-article-du-20minutes-les-policiers-de-carouge-iront-se-coucher-plus-tot") &&
+                  "11-04-article-du-20minutes-les-policiers-de-carouge-iront-se-coucher-plus-tot" ||
+                article.slug ===
+                  "deux-malfrats-tirent-sur-la-police-municipale-de-plan-les-ouates") &&
               !article.featuredImageFallback;
             return (
               <article
