@@ -35,7 +35,9 @@ export default function CommunicationsPage() {
                 article.slug ===
                   "pas-jouer-aux-cowboys-mais-juste-se-proteger" ||
                 article.slug ===
-                  "geneve-un-fourgon-fonce-sur-des-policiers-municipaux") &&
+                  "geneve-un-fourgon-fonce-sur-des-policiers-municipaux" ||
+                article.slug ===
+                  "engagement-au-quotidien-des-polices-municipales") &&
               !article.featuredImageFallback;
             return (
               <article
