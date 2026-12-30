@@ -37,7 +37,9 @@ export default function CommunicationsPreviewPage() {
                 article.slug ===
                   "geneve-un-fourgon-fonce-sur-des-policiers-municipaux" ||
                 article.slug ===
-                  "engagement-au-quotidien-des-polices-municipales") &&
+                  "engagement-au-quotidien-des-polices-municipales" ||
+                article.slug ===
+                  "11-04-article-du-20minutes-les-policiers-de-carouge-iront-se-coucher-plus-tot") &&
               !article.featuredImageFallback;
             return (
               <article
