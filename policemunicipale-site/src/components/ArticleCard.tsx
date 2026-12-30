@@ -12,7 +12,7 @@ export function ArticleCard({ article }: { article: ArticleMeta }) {
       >
         <Image
           src={article.featuredImage}
-          alt=""
+          alt={article.featuredImageAlt}
           width={640}
           height={360}
         />

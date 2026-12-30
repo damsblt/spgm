@@ -6,6 +6,8 @@
 
 ---
 
+![Deux agents de la Police Municipale vus de dos, à côté d’un véhicule de la Police Municipale](../images/vignette-cowboys-proteger.jpg)
+
 20 Minutes rapporte, le 14 février 2019, que le conseiller d’État chargé de la sécurité, Mauro Poggia, veut armer les policiers municipaux. Leur syndicat applaudit cette orientation. Les communes s’y opposent.
 
 Damien Menetrey, président du SPMG, se félicite de cette volonté. Il rappelle le constat selon lequel les criminels ne font pas la différence entre un policier municipal et un policier cantonal. Dans une interview accordée à 20 Minutes, le magistrat avait jugé la mesure nécessaire, notamment pour pallier le sous-effectif des services de sécurité du canton et pour mieux se coordonner avec eux.

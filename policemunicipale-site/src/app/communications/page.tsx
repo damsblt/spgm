@@ -31,7 +31,9 @@ export default function CommunicationsPage() {
             const href = externalCommunicationHref(article);
             const subtitle = publishedSubtitle(article.body);
             const showPhoto =
-              article.slug === "au-service-de-la-population-genevoise" &&
+              (article.slug === "au-service-de-la-population-genevoise" ||
+                article.slug ===
+                  "pas-jouer-aux-cowboys-mais-juste-se-proteger") &&
               !article.featuredImageFallback;
             return (
               <article
@@ -44,7 +46,7 @@ export default function CommunicationsPage() {
                   <div className="comm-preview-item__media">
                     <Image
                       src={article.featuredImage}
-                      alt="Damien Menetrey, président du SPMG, interviewé par Radio Lac"
+                      alt={article.featuredImageAlt}
                       width={640}
                       height={360}
                     />
