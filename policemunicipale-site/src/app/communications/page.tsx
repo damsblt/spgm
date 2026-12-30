@@ -7,6 +7,7 @@ import {
   getAllArticles,
   publishedSubtitle,
 } from "@/lib/content";
+import { discoverArticleLabel } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Communications",
@@ -65,7 +66,9 @@ export default function CommunicationsPage() {
                   <h2>{article.title}</h2>
                   {subtitle ? <p>{subtitle}</p> : null}
                   {href ? (
-                    <ExternalLink href={href}>Découvrir l’article</ExternalLink>
+                    <ExternalLink href={href}>
+                      {discoverArticleLabel(href)}
+                    </ExternalLink>
                   ) : null}
                 </div>
               </article>
