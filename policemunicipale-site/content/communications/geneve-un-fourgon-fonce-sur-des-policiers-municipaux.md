@@ -5,6 +5,8 @@
 
 ---
 
+![Vue plongeante d’une rue étroite, avec un fourgon blanc au milieu de la chaussée](../images/vignette-fourgon-geneve.jpg)
+
 À Genève, un fourgon a foncé sur des policiers municipaux lors d’un contrôle. Cet incident rappelle les risques auxquels nos collègues sont exposés dans l’exercice de leurs fonctions.
 
 Le SPMG exprime sa solidarité avec les agents concernés et souligne une nouvelle fois l’urgence de mieux protéger les polices municipales genevoises.

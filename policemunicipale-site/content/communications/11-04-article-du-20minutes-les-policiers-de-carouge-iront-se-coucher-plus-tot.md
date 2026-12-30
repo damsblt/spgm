@@ -1,10 +1,12 @@
-# 11.04, article du 20minutes. Les policiers de Carouge iront se coucher plus tôt.
+# Les policiers de Carouge iront se coucher plus tôt.
 
 **Source:** https://policemunicipale.ch/http-policemunicipale-ch-wp-content-uploads-2019-04-11-04-les-policiers-de-carouge-iront-se-coucher-plus-tot-pdf/
 **Article:** https://www.20min.ch/fr/story/les-policiers-de-carouge-iront-se-coucher-plus-tot-916485082492
 **Date:** 2019-04-11
 
 ---
+
+![Un agent de la Police Municipale vu de dos, à côté d’un panneau de signalisation](../images/vignette-carouge-coucher.jpg)
 
 20 Minutes rapporte, le 11 avril 2019, que les agents de la police municipale de Carouge ne patrouillent plus jusqu’à l’aube depuis le 1er avril. La commune veut une plus grande présence de jour.
 

@@ -7,6 +7,7 @@ import {
   getAllArticles,
   publishedSubtitle,
 } from "@/lib/content";
+import { discoverArticleLabel } from "@/lib/links";
 
 export const metadata: Metadata = {
   title: "Communications",
@@ -31,7 +32,17 @@ export default function CommunicationsPage() {
             const href = externalCommunicationHref(article);
             const subtitle = publishedSubtitle(article.body);
             const showPhoto =
-              article.slug === "au-service-de-la-population-genevoise" &&
+              (article.slug === "au-service-de-la-population-genevoise" ||
+                article.slug ===
+                  "pas-jouer-aux-cowboys-mais-juste-se-proteger" ||
+                article.slug ===
+                  "geneve-un-fourgon-fonce-sur-des-policiers-municipaux" ||
+                article.slug ===
+                  "engagement-au-quotidien-des-polices-municipales" ||
+                article.slug ===
+                  "11-04-article-du-20minutes-les-policiers-de-carouge-iront-se-coucher-plus-tot" ||
+                article.slug ===
+                  "deux-malfrats-tirent-sur-la-police-municipale-de-plan-les-ouates") &&
               !article.featuredImageFallback;
             return (
               <article
@@ -44,7 +55,7 @@ export default function CommunicationsPage() {
                   <div className="comm-preview-item__media">
                     <Image
                       src={article.featuredImage}
-                      alt="Damien Menetrey, président du SPMG, interviewé par Radio Lac"
+                      alt={article.featuredImageAlt}
                       width={640}
                       height={360}
                     />
@@ -57,7 +68,9 @@ export default function CommunicationsPage() {
                   <h2>{article.title}</h2>
                   {subtitle ? <p>{subtitle}</p> : null}
                   {href ? (
-                    <ExternalLink href={href}>Découvrir l’article</ExternalLink>
+                    <ExternalLink href={href}>
+                      {discoverArticleLabel(href)}
+                    </ExternalLink>
                   ) : null}
                 </div>
               </article>
